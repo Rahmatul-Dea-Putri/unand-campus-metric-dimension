@@ -1,0 +1,106 @@
+Kode,Nama_Gedung,Kawasan
+A1,RPX,Asrama
+A2,Rusunawa,Asrama
+A3,Pupera,Asrama
+A4,Menpera,Asrama
+A5,Roesma,Asrama
+A6,Putih,Asrama
+A7,Hijau,Asrama
+A8,Oren,Asrama
+A9,Rusun ASN,Asrama
+A10,Rusun Nakes,Asrama
+B1,BC,Business Center
+B2,TEFA Mart,Business Center
+B3,Queen Cafe,Business Center
+B4,Kantin Barokah,Business Center
+B5,Unand Co-Workspace,Business Center
+C1,PKM,Rektorat / Pusat
+C2,Rektorat,Rektorat / Pusat
+C3,Auditorium,Rektorat / Pusat
+C4,CH UNAND,Rektorat / Pusat
+C5,Pusat Bahasa,Rektorat / Pusat
+C6,Unit Kearsipan UNAND,Rektorat / Pusat
+C7,Perpustakaan,Rektorat / Pusat
+C8,Inbistek Unand,Rektorat / Pusat
+C9,Laboratorium Sentral,Rektorat / Pusat
+C10,Lab Sumantran Biota,Rektorat / Pusat
+C11,Gedung Futsal,Rektorat / Pusat
+C12,Kebun Tumbuhan Obat,Rektorat / Pusat
+D1,Pertamina,Zona Kesehatan
+D2,Klinik Medika,Zona Kesehatan
+D3,RS Unand,Zona Kesehatan
+D4,Masjid Nurul Ilmi,Zona Kesehatan
+D5,BSM KK Unand,Zona Kesehatan
+E1,Ged E FK,Fakultas Kedokteran
+E2,Ged F tutorial FK,Fakultas Kedokteran
+E3,Ged CBT FK,Fakultas Kedokteran
+E4,FK,Fakultas Kedokteran
+E5,Ged OSCE FK,Fakultas Kedokteran
+F1,FKep,Fakultas Keperawatan
+G1,FISIP,FISIP
+G2,Lab Sosiologi,FISIP
+G3,Musholla Ar-Rashid FISIP,FISIP
+G4,Mabes FISIP,FISIP
+G5,JKAP Lab AP,FISIP
+G6,CH FISIP Unand,FISIP
+H1,Ged Depart FH,Fakultas Hukum
+H2,CIAR FH,Fakultas Hukum
+H3,BO sewaalatcamp,Fakultas Hukum
+H4,Tahir Found Build,Fakultas Hukum
+H5,GSG FH,Fakultas Hukum
+H6,NERU FH,Fakultas Hukum
+I1,FIB,FIB
+I2,Pusat Studi Humaniora,FIB
+I3,Musholla Al-Munir,FIB
+J1,Gedung Depart FTI,FTI
+K1,Pascasarjana,Pascasarjana
+L1,Gedung Depart Fak.Farmasi,Fakultas Farmasi
+L2,Masjid Adz Dzikra,Fakultas Farmasi
+M1,Ged Kuliah A,Kuliah Sentral
+M2,Ged Kuliah B,Kuliah Sentral
+M3,Ged Kuliah C,Kuliah Sentral
+M4,Ged Kuliah D,Kuliah Sentral
+M5,Ged Kuliah E,Kuliah Sentral
+M6,Ged Kuliah F,Kuliah Sentral
+M7,Ged Kuliah G,Kuliah Sentral
+M8,Ged Kuliah H,Kuliah Sentral
+M9,Ged Kuliah I,Kuliah Sentral
+M10,Ged Kuliah J,Kuliah Sentral
+N1,Ged Dept Teknik Industri,Fakultas Teknik
+N2,Musholla FT,Fakultas Teknik
+N3,Ged Dept Teknik Mesin,Fakultas Teknik
+N4,Ged Dept Teknik Elektro,Fakultas Teknik
+N5,Ged FT Unand,Fakultas Teknik
+N6,Ged Dept Teknik Sipil,Fakultas Teknik
+N7,Sekre BM KM FT,Fakultas Teknik
+O1,Ged FMIPA,Zona FMIPA
+O2,Ged Depart FMIPA,Zona FMIPA
+O3,Lab Fisiologi Tumbuhan,Zona FMIPA
+O4,Lab Struktur Hewan,Zona FMIPA
+O5,Lab Matematika,Zona FMIPA
+O6,Plaza FMIPA,Zona FMIPA
+O7,Musholla Baitul Ilmi,Zona FMIPA
+O8,PKM FMIPA,Zona FMIPA
+P1,Ged 1 FEB,FEB
+P2,Ged 2 FEB,FEB
+P3,Ged 3 FEB,FEB
+P4,Pascasarjana FEB,FEB
+Q1,Ged 1 Fateta,Fateta
+Q2,Dept Proteksi Tanaman,Fateta
+Q3,Ged 2 Fateta,Fateta
+Q4,PKM Fateta,Fateta
+R1,Agrikultur Faperta,Faperta
+R2,Dept Ilmu Tanah Faperta,Faperta
+R3,Jur BDP Faperta,Faperta
+R4,Masjid Al-Kahfi Faperta,Faperta
+R5,Labor Faperta,Faperta
+R6,Klinik Tanaman Faperta,Faperta
+R7,KOMMA Faperta,Faperta
+S1,Ged 1 Dept Faterna,Faterna
+S2,Ged 2 Dept Faterna,Faterna
+S3,Ged 3 Dept Faterna,Faterna
+S4,Masjid Albarokah Faterna,Faterna
+S5,Peternakan Convention Center,Faterna
+S6,Faterna Milenial Cafe,Faterna
+S7,PKM Faterna,Faterna
+T1,Dekanat FKesmas,FKesmas
